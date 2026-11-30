@@ -2,7 +2,9 @@
 
 Sudoku::Sudoku()
     : difficulty_(Difficulty::Easy),
-      gameStarted_(false) {
+      gameStarted_(false),
+      gameOver_(false),
+      errorCount_(0) {
 }
 
 void Sudoku::newGame(Difficulty difficulty) {
@@ -14,6 +16,8 @@ void Sudoku::newGame(Difficulty difficulty) {
     solution_ = generated.solution;
 
     gameStarted_ = true;
+    gameOver_ = false;
+    errorCount_ = 0;
 }
 
 int Sudoku::getCell(int row, int col) const {
@@ -21,43 +25,55 @@ int Sudoku::getCell(int row, int col) const {
 }
 
 bool Sudoku::makeMove(int row, int col, int value) {
-    if (!gameStarted_) 
+    if (!gameStarted_ || gameOver_)
+        return false;
+    
+    if (row < 0 || row >= 9 || col < 0 || col >= 9) 
         return false;
 
-    if (board.isGiven(row, col)) // Нельзя изменять исходные клетки
+    if (value < 1 || value > 9)
         return false;
 
-    if (!solver.isValidMove(board, row, col, value)) { // Проверяем правильность хода
+    if (board.isGiven(row, col))
         return false;
+
+    if (!board.setCell(row, col, value)) 
+        return false;
+
+    if (!isCorrectMove(row, col, value)) {
+        errorCount_++;
+
+        if (errorCount_ >= 3) 
+            gameOver_ = true;
     }
-
-    board.setCell(row, col, value);
 
     return true;
 }
 
 bool Sudoku::isGameWon() const {
-    if (!gameStarted_) {
+    if (!gameStarted_ || gameOver_)
         return false;
-    }
 
     for (int row = 0; row < 9; ++row) {
         for (int col = 0; col < 9; ++col) {
-            if (board.getCell(row, col) != solution_.getCell(row, col)) {
+            if (board.getCell(row, col) != solution_.getCell(row, col))
                 return false;
-            }
         }
     }
 
     return true;
 }
+
 void Sudoku::resetGame() {
-    if (!gameStarted_) {
+    if (!gameStarted_)
         return;
-    }
 
     board.reset();
+
+    errorCount_ = 0;
+    gameOver_ = false;
 }
+
 const Board& Sudoku::getBoard() const {
     return board;
 }
@@ -84,4 +100,12 @@ bool Sudoku::isCorrectMove(int row, int col, int value) const {
     }
 
     return solution_.getCell(row, col) == value;
+}
+
+int Sudoku::getErrorCount() const {
+    return errorCount_;
+}
+
+bool Sudoku::isGameOver() const {
+    return gameOver_;
 }

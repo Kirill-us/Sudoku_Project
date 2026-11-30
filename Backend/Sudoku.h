@@ -29,6 +29,10 @@ public:
     // Проверить, является ли ход правильным решением
     bool isCorrectMove(int row, int col, int value) const;
 
+    int getErrorCount() const;
+
+    bool isGameOver() const;
+
 private:
     Board board;
     Generator generator;
@@ -37,7 +41,10 @@ private:
     Difficulty difficulty_;
 
     bool gameStarted_;
+    bool gameOver_;
 
+    int errorCount_;
+    
     Board solution_;
 };
 
