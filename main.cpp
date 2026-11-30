@@ -1,31 +1,26 @@
+
 #include <iostream>
-#include "Backend/Generator.h"
-#include "Backend/Solver.h"
+#include "Backend/Sudoku.h"
 
 int main() {
-    Generator generator;
+    Sudoku game;
 
-    Board board = generator.generatePuzzle(Difficulty::Hard);
+    // Начинаем новую лёгкую игру
+   game.newGame(Difficulty::Easy);
 
-    std::cout << "Generated Sudoku:\n\n";
+bool allGivenCorrect = true;
 
-    for (int row = 0; row < 9; ++row) {
-        for (int col = 0; col < 9; ++col) {
-            int value = board.getCell(row, col);
+for (int row = 0; row < 9; ++row) {
+    for (int col = 0; col < 9; ++col) {
+        int value = game.getCell(row, col);
 
-            if (value == 0) {
-                std::cout << ". ";
-            } else {
-                std::cout << value << " ";
-            }
+        if (value != 0 && !game.isCorrectMove(row, col, value)) {
+            allGivenCorrect = false;
         }
-
-        std::cout << '\n';
     }
+}
 
-    Solver solver;
-
-    int solutions = solver.countSolutions(board);
-
-    return 0;
+std::cout << "All given cells correct: "
+          << (allGivenCorrect ? "YES" : "NO")
+          << '\n';
 }

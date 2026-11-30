@@ -18,10 +18,12 @@ public:
 
     bool isGiven(int row, int col) const; // проверяет, является ли клетка заданной
 
-    bool isValidValue(int row, int col, int value);
+    bool isValidValue(int row, int col, int value) const;
 
     void clear(); // очищает доску, удаляя все значения клеток
 
+    int getOriginalCell(int row, int col) const;
+    void reset();
 private:
     Grid cells; // текущее состояние игрового поля.
     Grid original; // исходные числа головоломки.

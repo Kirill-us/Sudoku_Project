@@ -46,11 +46,16 @@ bool Board::isGiven(int row, int col) const {
     return original[row][col] != 0;
 }
 
-bool Board::isValidValue(int row, int col, int value) {
+bool Board::isValidValue(int row, int col, int value) const {
+    if (!isValidPosition(row, col))
+        return false;
+
     if (value < 0 || value > 9)
         return false;
+
     if (isGiven(row, col))
         return false;
+
     return true;
 }
 
@@ -60,4 +65,16 @@ bool Board::setCell(int row, int col, int value) {
         return true;
     }
     return false;
+}
+
+int Board::getOriginalCell(int row, int col) const {
+    if (!isValidPosition(row, col)) {
+        throw std::out_of_range("Invalid cell position");
+    }
+
+    return original[row][col];
+}
+
+void Board::reset() {
+    cells = original;
 }

@@ -2,6 +2,7 @@
 #include "Solver.h"
 #include <algorithm>
 #include <array>
+#include <stdexcept>
 
 Generator::Generator() : rng_(std::random_device{}()) {
 }
@@ -9,7 +10,9 @@ Generator::Generator() : rng_(std::random_device{}()) {
 Board Generator::generateSolvedBoard() {
     Board::Grid grid{};
 
-    fillGrid(grid);
+    if (!fillGrid(grid)) {
+    throw std::runtime_error("Failed to generate Sudoku board");
+}
 
     Board board;
     board.loadPuzzle(grid);
@@ -67,18 +70,34 @@ bool Generator::isSafe(const Board::Grid& grid, int row, int col, int value) {
     return true;
 }
 
-Board Generator::generatePuzzle(Difficulty difficulty) {
-    Board solvedBoard = generateSolvedBoard(); // решенное 
-
-    Board::Grid puzzle{}; // Копируем значения в Grid
+int Generator::countEmptyCells(const Board& board) {
+    int emptyCells = 0;
 
     for (int row = 0; row < 9; ++row) {
         for (int col = 0; col < 9; ++col) {
-            puzzle[row][col] = solvedBoard.getCell(row, col);
+            if (board.getCell(row, col) == 0) {
+                ++emptyCells;
+            }
         }
     }
 
-    int cellsToRemove = 0; // Количество клеток, которые нужно удалить
+    return emptyCells;
+}
+
+GeneratedPuzzle Generator::generateGame(Difficulty difficulty) {
+    // Создаём полное решение
+    Board solution = generateSolvedBoard();
+
+    // Копируем решение в обычный массив
+    Board::Grid puzzle{};
+
+    for (int row = 0; row < 9; ++row) {
+        for (int col = 0; col < 9; ++col) {
+            puzzle[row][col] = solution.getCell(row, col);
+        }
+    }
+
+    int cellsToRemove = 0;
 
     switch (difficulty) {
         case Difficulty::Easy:
@@ -94,57 +113,38 @@ Board Generator::generatePuzzle(Difficulty difficulty) {
             break;
     }
 
-    std::array<int, 81> positions{}; // Список всех 81 клетки
+    std::array<int, 81> positions{};
 
     for (int i = 0; i < 81; ++i) {
         positions[i] = i;
     }
 
     std::shuffle(positions.begin(), positions.end(), rng_);
-    
-    Solver solver; // Удаляем числа
 
-int removed = 0;
+    Solver solver;
+    int removed = 0;
 
-for (int i = 0; i < 81 && removed < cellsToRemove; ++i) {
-    int position = positions[i];
+    for (int i = 0; i < 81 && removed < cellsToRemove; ++i) {
+        int position = positions[i];
 
-    int row = position / 9;
-    int col = position % 9;
+        int row = position / 9;
+        int col = position % 9;
 
-    int oldValue = puzzle[row][col];
+        int oldValue = puzzle[row][col];
+        puzzle[row][col] = 0;
 
-    puzzle[row][col] = 0;
+        Board candidate;
+        candidate.loadPuzzle(puzzle);
 
-    Board candidate;
-    candidate.loadPuzzle(puzzle);
-
-    int solutions = solver.countSolutions(candidate); // Проверяем количество решений
-
-    if (solutions == 1) {
-        ++removed;
-    } else {
-        // Вернём число обратно
-        puzzle[row][col] = oldValue; // Вернём число обратно
-    }
-}
-
-    Board result;
-    result.loadPuzzle(puzzle);
-
-    return result;
-}
-
-int Generator::countEmptyCells(const Board& board) {
-    int emptyCells = 0;
-
-    for (int row = 0; row < 9; ++row) {
-        for (int col = 0; col < 9; ++col) {
-            if (board.getCell(row, col) == 0) {
-                ++emptyCells;
-            }
+        if (solver.countSolutions(candidate) == 1) {
+            ++removed;
+        } else {
+            puzzle[row][col] = oldValue;
         }
     }
 
-    return emptyCells;
+    Board puzzleBoard;
+    puzzleBoard.loadPuzzle(puzzle);
+
+    return {puzzleBoard, solution};
 }

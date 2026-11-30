@@ -11,15 +11,20 @@ enum class Difficulty {
     Hard
 };
 
+struct GeneratedPuzzle {
+    Board puzzle;
+    Board solution;
+};
+
 class Generator {
 public:
     Generator();
 
     Board generateSolvedBoard();
 
-    Board generatePuzzle(Difficulty difficulty);
-
     int countEmptyCells(const Board& board);
+
+    GeneratedPuzzle generateGame(Difficulty difficulty);
 private:
     std::mt19937 rng_;
 
