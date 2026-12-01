@@ -109,3 +109,78 @@ int Sudoku::getErrorCount() const {
 bool Sudoku::isGameOver() const {
     return gameOver_;
 }
+
+// ui
+int Sudoku::remaining(int digit) const {
+    if (digit < 1 || digit > 9) {
+        return 0;
+    }
+
+    if (!gameStarted_) {
+        return 9;
+    }
+
+    int count = 0;
+
+    for (int row = 0; row < 9; ++row) {
+        for (int col = 0; col < 9; ++col) {
+            if (board.getCell(row, col) == digit) {
+                ++count;
+            }
+        }
+    }
+
+    int result = 9 - count;
+    return result < 0 ? 0 : result;
+}
+
+bool Sudoku::hasProgress() const {
+    if (!gameStarted_) {
+        return false;
+    }
+
+    for (int row = 0; row < 9; ++row) {
+        for (int col = 0; col < 9; ++col) {
+            if (board.getCell(row, col) != 0 &&
+                !board.isGiven(row, col)) {
+                return true;
+            }
+        }
+    }
+
+    return false;
+}
+
+bool Sudoku::clearCell(int row, int col) {
+    if (!gameStarted_ || gameOver_) {
+        return false;
+    }
+
+    if (row < 0 || row >= 9 || col < 0 || col >= 9) {
+        return false;
+    }
+
+    if (board.isGiven(row, col)) {
+        return false;
+    }
+
+    return board.setCell(row, col, 0);
+}
+
+bool Sudoku::isCellWrong(int row, int col) const {
+    if (!gameStarted_) {
+        return false;
+    }
+
+    if (row < 0 || row >= 9 || col < 0 || col >= 9) {
+        return false;
+    }
+
+    int value = board.getCell(row, col);
+
+    if (value == 0 || board.isGiven(row, col)) {
+        return false;
+    }
+
+    return !isCorrectMove(row, col, value);
+}

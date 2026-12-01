@@ -33,6 +33,12 @@ public:
 
     bool isGameOver() const;
 
+    // ui
+    int remaining(int digit) const;
+    bool hasProgress() const;
+    bool clearCell(int row, int col);
+    bool isCellWrong(int row, int col) const;
+
 private:
     Board board;
     Generator generator;
