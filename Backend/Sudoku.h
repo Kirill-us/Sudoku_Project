@@ -5,6 +5,7 @@
 #include "Board.h"
 #include "Solver.h"
 #include "Generator.h"
+#include <chrono>
 
 class Sudoku {
 public:
@@ -39,6 +40,11 @@ public:
     bool clearCell(int row, int col);
     bool isCellWrong(int row, int col) const;
 
+    // time
+    void togglePause();
+    bool isPaused() const;
+    int getElapsedSeconds() const;
+
 private:
     Board board;
     Generator generator;
@@ -52,6 +58,11 @@ private:
     int errorCount_;
     
     Board solution_;
+
+    // time
+    bool paused_;
+    int elapsedBeforePause_;
+    std::chrono::steady_clock::time_point startTime_;
 };
 
 #endif

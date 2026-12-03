@@ -4,6 +4,10 @@ Sudoku::Sudoku()
     : difficulty_(Difficulty::Easy),
       gameStarted_(false),
       gameOver_(false),
+      // time
+      paused_(false),
+      elapsedBeforePause_(0),
+
       errorCount_(0) {
 }
 
@@ -18,6 +22,11 @@ void Sudoku::newGame(Difficulty difficulty) {
     gameStarted_ = true;
     gameOver_ = false;
     errorCount_ = 0;
+
+    // time
+    paused_ = false;
+    elapsedBeforePause_ = 0;
+    startTime_ = std::chrono::steady_clock::now();
 }
 
 int Sudoku::getCell(int row, int col) const {
@@ -25,7 +34,7 @@ int Sudoku::getCell(int row, int col) const {
 }
 
 bool Sudoku::makeMove(int row, int col, int value) {
-    if (!gameStarted_ || gameOver_)
+    if (!gameStarted_ || gameOver_ || paused_)
         return false;
     
     if (row < 0 || row >= 9 || col < 0 || col >= 9) 
@@ -43,8 +52,14 @@ bool Sudoku::makeMove(int row, int col, int value) {
     if (!isCorrectMove(row, col, value)) {
         errorCount_++;
 
-        if (errorCount_ >= 3) 
+        if (errorCount_ >= 3) {
+            elapsedBeforePause_ = getElapsedSeconds();
             gameOver_ = true;
+        }
+    }
+
+    if (!gameOver_ && isGameWon()) {
+        elapsedBeforePause_ = getElapsedSeconds();
     }
 
     return true;
@@ -65,13 +80,17 @@ bool Sudoku::isGameWon() const {
 }
 
 void Sudoku::resetGame() {
-    if (!gameStarted_)
+    if (!gameStarted_) {
         return;
+    }
 
     board.reset();
 
     errorCount_ = 0;
     gameOver_ = false;
+    paused_ = false;
+    elapsedBeforePause_ = 0;
+    startTime_ = std::chrono::steady_clock::now();
 }
 
 const Board& Sudoku::getBoard() const {
@@ -152,7 +171,7 @@ bool Sudoku::hasProgress() const {
 }
 
 bool Sudoku::clearCell(int row, int col) {
-    if (!gameStarted_ || gameOver_) {
+    if (!gameStarted_ || gameOver_ || paused_) {
         return false;
     }
 
@@ -183,4 +202,41 @@ bool Sudoku::isCellWrong(int row, int col) const {
     }
 
     return !isCorrectMove(row, col, value);
+}
+
+// time
+
+void Sudoku::togglePause() {
+    if (!gameStarted_ || gameOver_ || isGameWon()) {
+        return;
+    }
+
+    if (!paused_) {
+        elapsedBeforePause_ = getElapsedSeconds();
+        paused_ = true;
+    } else {
+        startTime_ = std::chrono::steady_clock::now();
+        paused_ = false;
+    }
+}
+
+bool Sudoku::isPaused() const {
+    return paused_;
+}
+
+int Sudoku::getElapsedSeconds() const {
+    if (!gameStarted_) {
+        return 0;
+    }
+
+    if (paused_ || gameOver_ || isGameWon()) {
+        return elapsedBeforePause_;
+    }
+
+    auto now = std::chrono::steady_clock::now();
+
+    return elapsedBeforePause_ +
+        std::chrono::duration_cast<std::chrono::seconds>(
+            now - startTime_
+        ).count();
 }
