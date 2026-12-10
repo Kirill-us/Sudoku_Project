@@ -1,9 +1,9 @@
 CMakeFiles/Sudocu.dir/src/GameController.cpp.o: \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/GameController.cpp \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/GameController.cpp \
  /usr/include/stdc-predef.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/GameController.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Sudoku.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Board.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/GameController.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Sudoku.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Board.h \
  /usr/include/c++/16/array /usr/include/c++/16/compare \
  /usr/include/c++/16/bits/version.h \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++config.h \
@@ -102,7 +102,7 @@ CMakeFiles/Sudocu.dir/src/GameController.cpp.o: \
  /usr/include/c++/16/bits/uses_allocator.h \
  /usr/include/c++/16/bits/uses_allocator_args.h /usr/include/c++/16/tuple \
  /usr/include/c++/16/bits/invoke.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Generator.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Generator.h \
  /usr/include/c++/16/random /usr/include/c++/16/cmath /usr/include/math.h \
  /usr/include/bits/math-vector.h /usr/include/bits/libm-simd-decl-stubs.h \
  /usr/include/bits/flt-eval-method.h /usr/include/bits/fp-logb.h \

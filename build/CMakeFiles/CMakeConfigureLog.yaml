@@ -186,7 +186,7 @@ events:
       Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
       
       The C compiler identification is GNU, found in:
-        /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/4.5.1/CompilerIdC/a.out
+        /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/4.5.1/CompilerIdC/a.out
       
   -
     kind: "find-v1"
@@ -764,7 +764,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
       
       The CXX compiler identification is GNU, found in:
-        /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/4.5.1/CompilerIdCXX/a.out
+        /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/4.5.1/CompilerIdCXX/a.out
       
   -
     kind: "find-v1"
@@ -859,8 +859,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-3wQZLV"
-      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-3wQZLV"
+      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-pkLGrE"
+      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-pkLGrE"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -870,13 +870,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-3wQZLV'
+        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-pkLGrE'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9acf5/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_9acf5.dir/build.make CMakeFiles/cmTC_9acf5.dir/build
-        make[1]: Entering directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-3wQZLV'
-        Building C object CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -v -o CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_74581/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_74581.dir/build.make CMakeFiles/cmTC_74581.dir/build
+        make[1]: Entering directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-pkLGrE'
+        Building C object CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         Target: x86_64-pc-linux-gnu
@@ -884,8 +884,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 16.2.1 20260810 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9acf5.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_9acf5.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/cc33W7Jk.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_74581.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_74581.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccVUvxn7.s
         GNU C23 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)
         	compiled by GNU C version 16.2.1 20260810, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
         
@@ -899,14 +899,14 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: f931fde8682f21d1ebcf65f6b881e532
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9acf5.dir/'
-         as -v --64 -o CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o /tmp/cc33W7Jk.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_74581.dir/'
+         as -v --64 -o CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o /tmp/ccVUvxn7.s
         GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_9acf5
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9acf5.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_74581
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_74581.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper
@@ -917,14 +917,14 @@ events:
         gcc version 16.2.1 20260810 (GCC) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9acf5' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9acf5.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQVxRzB.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9acf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_74581' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_74581.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccv7hOxb.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_74581 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
         collect2 version 16.2.1 20260810
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQVxRzB.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9acf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccv7hOxb.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_74581 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
         GNU ld (GNU Binutils) 2.47
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9acf5' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9acf5.'
-        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o -o cmTC_9acf5
-        make[1]: Leaving directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-3wQZLV'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_74581' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_74581.'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o -o cmTC_74581
+        make[1]: Leaving directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-pkLGrE'
         
       exitCode: 0
   -
@@ -957,13 +957,13 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-3wQZLV']
+        ignore line: [Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-pkLGrE']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_9acf5/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_9acf5.dir/build.make CMakeFiles/cmTC_9acf5.dir/build]
-        ignore line: [make[1]: Entering directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-3wQZLV']
-        ignore line: [Building C object CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_74581/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_74581.dir/build.make CMakeFiles/cmTC_74581.dir/build]
+        ignore line: [make[1]: Entering directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-pkLGrE']
+        ignore line: [Building C object CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [Target: x86_64-pc-linux-gnu]
@@ -971,8 +971,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 16.2.1 20260810 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9acf5.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_9acf5.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/cc33W7Jk.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_74581.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1 -quiet -v /usr/share/cmake/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_74581.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o /tmp/ccVUvxn7.s]
         ignore line: [GNU C23 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)]
         ignore line: [	compiled by GNU C version 16.2.1 20260810  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
         ignore line: []
@@ -986,14 +986,14 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: f931fde8682f21d1ebcf65f6b881e532]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9acf5.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o /tmp/cc33W7Jk.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_74581.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o /tmp/ccVUvxn7.s]
         ignore line: [GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_9acf5]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9acf5.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_74581]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_74581.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper]
@@ -1004,13 +1004,13 @@ events:
         ignore line: [gcc version 16.2.1 20260810 (GCC) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_9acf5' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_9acf5.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQVxRzB.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9acf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_74581' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_74581.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccv7hOxb.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_74581 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2] ==> ignore
           arg [-plugin] ==> ignore, skip following value
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so] ==> skip value of -plugin
           arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccQVxRzB.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccv7hOxb.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s_asneeded] ==> ignore
           arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
@@ -1026,7 +1026,7 @@ events:
           arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
           arg [-pie] ==> ignore
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_9acf5] ==> skip value of -o
+          arg [cmTC_74581] ==> skip value of -o
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o]
@@ -1038,7 +1038,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [-lgcc_s_asneeded] ==> lib [gcc_s_asneeded]
           arg [-latomic_asneeded] ==> lib [atomic_asneeded]
@@ -1048,9 +1048,9 @@ events:
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
         ignore line: [collect2 version 16.2.1 20260810]
-        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQVxRzB.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9acf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/usr/bin/ld]
-        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQVxRzB.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9acf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQVxRzB.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_9acf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_9acf5.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccv7hOxb.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_74581 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/usr/bin/ld]
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccv7hOxb.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_74581 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccv7hOxb.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s_asneeded --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_74581 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_74581.dir/CMakeCCompilerABI.c.o -lgcc -lgcc_s_asneeded -latomic_asneeded -lc -lgcc -lgcc_s_asneeded /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
         linker tool for 'C': /usr/bin/ld -m;elf_x86_64
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
@@ -1087,8 +1087,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-6OPFnG"
-      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-6OPFnG"
+      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-XaqFM4"
+      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-XaqFM4"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -1099,13 +1099,13 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: false
       stdout: |
-        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-6OPFnG'
+        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-XaqFM4'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5dcf5/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_5dcf5.dir/build.make CMakeFiles/cmTC_5dcf5.dir/build
-        make[1]: Entering directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-6OPFnG'
-        Building CXX object CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_ee482/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_ee482.dir/build.make CMakeFiles/cmTC_ee482.dir/build
+        make[1]: Entering directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-XaqFM4'
+        Building CXX object CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         Target: x86_64-pc-linux-gnu
@@ -1113,8 +1113,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 16.2.1 20260810 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5dcf5.dir/'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_5dcf5.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccw9hbcc.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee482.dir/'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ee482.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccSxQALc.s
         GNU C++20 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)
         	compiled by GNU C version 16.2.1 20260810, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.28-GMP
         
@@ -1131,14 +1131,14 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 4e9ac8b201f4ca740be09d0c7a39f82f
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5dcf5.dir/'
-         as -v --64 -o CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccw9hbcc.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee482.dir/'
+         as -v --64 -o CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccSxQALc.s
         GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_5dcf5
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5dcf5.dir/link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_ee482
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ee482.dir/link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper
@@ -1149,14 +1149,14 @@ events:
         gcc version 16.2.1 20260810 (GCC) 
         COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5dcf5' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_5dcf5.'
-         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccWW375K.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5dcf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ee482' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ee482.'
+         /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjsAKXk.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee482 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
         collect2 version 16.2.1 20260810
-        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccWW375K.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5dcf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
+        /usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjsAKXk.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee482 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o
         GNU ld (GNU Binutils) 2.47
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5dcf5' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_5dcf5.'
-        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_5dcf5
-        make[1]: Leaving directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-6OPFnG'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ee482' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ee482.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_ee482
+        make[1]: Leaving directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-XaqFM4'
         
       exitCode: 0
   -
@@ -1195,13 +1195,13 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|wild))("|,| |$)]
-        ignore line: [Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-6OPFnG']
+        ignore line: [Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-XaqFM4']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_5dcf5/fast]
-        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_5dcf5.dir/build.make CMakeFiles/cmTC_5dcf5.dir/build]
-        ignore line: [make[1]: Entering directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-6OPFnG']
-        ignore line: [Building CXX object CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_ee482/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_ee482.dir/build.make CMakeFiles/cmTC_ee482.dir/build]
+        ignore line: [make[1]: Entering directory '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-XaqFM4']
+        ignore line: [Building CXX object CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [Target: x86_64-pc-linux-gnu]
@@ -1209,8 +1209,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 16.2.1 20260810 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5dcf5.dir/']
-        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_5dcf5.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccw9hbcc.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee482.dir/']
+        ignore line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ee482.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o /tmp/ccSxQALc.s]
         ignore line: [GNU C++20 (GCC) version 16.2.1 20260810 (x86_64-pc-linux-gnu)]
         ignore line: [	compiled by GNU C version 16.2.1 20260810  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.28-GMP]
         ignore line: []
@@ -1227,14 +1227,14 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 4e9ac8b201f4ca740be09d0c7a39f82f]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5dcf5.dir/']
-        ignore line: [ as -v --64 -o CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccw9hbcc.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee482.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccSxQALc.s]
         ignore line: [GNU assembler version 2.47 (x86_64-pc-linux-gnu) using BFD version (GNU Binutils) 2.47]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_5dcf5]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5dcf5.dir/link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_ee482]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ee482.dir/link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper]
@@ -1245,13 +1245,13 @@ events:
         ignore line: [gcc version 16.2.1 20260810 (GCC) ]
         ignore line: [COMPILER_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-pc-linux-gnu/16/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/:/lib/../lib/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_5dcf5' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_5dcf5.']
-        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccWW375K.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5dcf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ee482' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ee482.']
+        link line: [ /usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2 -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjsAKXk.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee482 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/collect2] ==> ignore
           arg [-plugin] ==> ignore, skip following value
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so] ==> skip value of -plugin
           arg [-plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccWW375K.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccjsAKXk.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
@@ -1267,7 +1267,7 @@ events:
           arg [/lib64/ld-linux-x86-64.so.2] ==> skip value of -dynamic-linker
           arg [-pie] ==> ignore
           arg [-o] ==> ignore, skip following value
-          arg [cmTC_5dcf5] ==> skip value of -o
+          arg [cmTC_ee482] ==> skip value of -o
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o]
@@ -1279,7 +1279,7 @@ events:
           arg [-L/lib] ==> dir [/lib]
           arg [-L/usr/lib] ==> dir [/usr/lib]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -1291,9 +1291,9 @@ events:
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o]
           arg [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
         ignore line: [collect2 version 16.2.1 20260810]
-        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccWW375K.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5dcf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/usr/bin/ld]
-        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccWW375K.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5dcf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
-        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccWW375K.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_5dcf5 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_5dcf5.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjsAKXk.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee482 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker [/usr/bin/ld]
+        link line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjsAKXk.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee482 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o] ==> linker architecture flags [-m;elf_x86_64]
+        ignore line: [/usr/bin/ld -plugin /usr/lib/gcc/x86_64-pc-linux-gnu/16/liblto_plugin.so -plugin-opt=/usr/lib/gcc/x86_64-pc-linux-gnu/16/lto-wrapper -plugin-opt=-fresolution=/tmp/ccjsAKXk.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee482 /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o -L/usr/lib/gcc/x86_64-pc-linux-gnu/16 -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib -L/lib/../lib -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_ee482.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crtn.o]
         linker tool for 'CXX': /usr/bin/ld -m;elf_x86_64
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/Scrt1.o] ==> [/usr/lib/Scrt1.o]
         collapse obj [/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib/crti.o] ==> [/usr/lib/crti.o]
@@ -13455,8 +13455,8 @@ events:
     checks:
       - "Looking for XOpenDisplay in /usr/lib/libX11.so;/usr/lib/libXext.so"
     directories:
-      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-VC0fo6"
-      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-VC0fo6"
+      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-xA9uSB"
+      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-xA9uSB"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -13466,17 +13466,17 @@ events:
       variable: "X11_LIB_X11_SOLO"
       cached: true
       stdout: |
-        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-VC0fo6'
+        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-xA9uSB'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_520bb/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_520bb.dir/build.make CMakeFiles/cmTC_520bb.dir/build
-        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-VC0fo6»
-        Building C object CMakeFiles/cmTC_520bb.dir/CheckFunctionExists.c.o
-        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=XOpenDisplay   -o CMakeFiles/cmTC_520bb.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-VC0fo6/CheckFunctionExists.c
-        Linking C executable cmTC_520bb
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_520bb.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_520bb.dir/CheckFunctionExists.c.o -o cmTC_520bb  /usr/lib/libX11.so /usr/lib/libXext.so
-        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-VC0fo6»
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_e48ad/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_e48ad.dir/build.make CMakeFiles/cmTC_e48ad.dir/build
+        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-xA9uSB»
+        Building C object CMakeFiles/cmTC_e48ad.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=XOpenDisplay   -o CMakeFiles/cmTC_e48ad.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-xA9uSB/CheckFunctionExists.c
+        Linking C executable cmTC_e48ad
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e48ad.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_e48ad.dir/CheckFunctionExists.c.o -o cmTC_e48ad  /usr/lib/libX11.so /usr/lib/libXext.so
+        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-xA9uSB»
         
       exitCode: 0
   -
@@ -13489,8 +13489,8 @@ events:
     checks:
       - "Looking for gethostbyname"
     directories:
-      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-k5l2W1"
-      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-k5l2W1"
+      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-uRjGxE"
+      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-uRjGxE"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -13500,17 +13500,17 @@ events:
       variable: "CMAKE_HAVE_GETHOSTBYNAME"
       cached: true
       stdout: |
-        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-k5l2W1'
+        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-uRjGxE'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_abc85/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_abc85.dir/build.make CMakeFiles/cmTC_abc85.dir/build
-        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-k5l2W1»
-        Building C object CMakeFiles/cmTC_abc85.dir/CheckFunctionExists.c.o
-        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=gethostbyname   -o CMakeFiles/cmTC_abc85.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-k5l2W1/CheckFunctionExists.c
-        Linking C executable cmTC_abc85
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_abc85.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_abc85.dir/CheckFunctionExists.c.o -o cmTC_abc85
-        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-k5l2W1»
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_81c0d/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_81c0d.dir/build.make CMakeFiles/cmTC_81c0d.dir/build
+        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-uRjGxE»
+        Building C object CMakeFiles/cmTC_81c0d.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=gethostbyname   -o CMakeFiles/cmTC_81c0d.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-uRjGxE/CheckFunctionExists.c
+        Linking C executable cmTC_81c0d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_81c0d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_81c0d.dir/CheckFunctionExists.c.o -o cmTC_81c0d
+        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-uRjGxE»
         
       exitCode: 0
   -
@@ -13523,8 +13523,8 @@ events:
     checks:
       - "Looking for connect"
     directories:
-      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-H3SBH6"
-      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-H3SBH6"
+      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-piYwF4"
+      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-piYwF4"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -13534,17 +13534,17 @@ events:
       variable: "CMAKE_HAVE_CONNECT"
       cached: true
       stdout: |
-        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-H3SBH6'
+        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-piYwF4'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_03ceb/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_03ceb.dir/build.make CMakeFiles/cmTC_03ceb.dir/build
-        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-H3SBH6»
-        Building C object CMakeFiles/cmTC_03ceb.dir/CheckFunctionExists.c.o
-        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=connect   -o CMakeFiles/cmTC_03ceb.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-H3SBH6/CheckFunctionExists.c
-        Linking C executable cmTC_03ceb
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_03ceb.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_03ceb.dir/CheckFunctionExists.c.o -o cmTC_03ceb
-        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-H3SBH6»
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d6fa0/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_d6fa0.dir/build.make CMakeFiles/cmTC_d6fa0.dir/build
+        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-piYwF4»
+        Building C object CMakeFiles/cmTC_d6fa0.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=connect   -o CMakeFiles/cmTC_d6fa0.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-piYwF4/CheckFunctionExists.c
+        Linking C executable cmTC_d6fa0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d6fa0.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_d6fa0.dir/CheckFunctionExists.c.o -o cmTC_d6fa0
+        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-piYwF4»
         
       exitCode: 0
   -
@@ -13557,8 +13557,8 @@ events:
     checks:
       - "Looking for remove"
     directories:
-      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-Mku8iQ"
-      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-Mku8iQ"
+      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-bQIdwf"
+      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-bQIdwf"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -13568,17 +13568,17 @@ events:
       variable: "CMAKE_HAVE_REMOVE"
       cached: true
       stdout: |
-        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-Mku8iQ'
+        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-bQIdwf'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_1ba3e/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_1ba3e.dir/build.make CMakeFiles/cmTC_1ba3e.dir/build
-        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-Mku8iQ»
-        Building C object CMakeFiles/cmTC_1ba3e.dir/CheckFunctionExists.c.o
-        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=remove   -o CMakeFiles/cmTC_1ba3e.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-Mku8iQ/CheckFunctionExists.c
-        Linking C executable cmTC_1ba3e
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1ba3e.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_1ba3e.dir/CheckFunctionExists.c.o -o cmTC_1ba3e
-        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-Mku8iQ»
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_b4428/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_b4428.dir/build.make CMakeFiles/cmTC_b4428.dir/build
+        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-bQIdwf»
+        Building C object CMakeFiles/cmTC_b4428.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=remove   -o CMakeFiles/cmTC_b4428.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-bQIdwf/CheckFunctionExists.c
+        Linking C executable cmTC_b4428
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b4428.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_b4428.dir/CheckFunctionExists.c.o -o cmTC_b4428
+        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-bQIdwf»
         
       exitCode: 0
   -
@@ -13591,8 +13591,8 @@ events:
     checks:
       - "Looking for shmat"
     directories:
-      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-XCKBZF"
-      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-XCKBZF"
+      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-mxHr0F"
+      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-mxHr0F"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -13602,17 +13602,17 @@ events:
       variable: "CMAKE_HAVE_SHMAT"
       cached: true
       stdout: |
-        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-XCKBZF'
+        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-mxHr0F'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_14449/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_14449.dir/build.make CMakeFiles/cmTC_14449.dir/build
-        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-XCKBZF»
-        Building C object CMakeFiles/cmTC_14449.dir/CheckFunctionExists.c.o
-        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=shmat   -o CMakeFiles/cmTC_14449.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-XCKBZF/CheckFunctionExists.c
-        Linking C executable cmTC_14449
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_14449.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_14449.dir/CheckFunctionExists.c.o -o cmTC_14449
-        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-XCKBZF»
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_057c0/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_057c0.dir/build.make CMakeFiles/cmTC_057c0.dir/build
+        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-mxHr0F»
+        Building C object CMakeFiles/cmTC_057c0.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=shmat   -o CMakeFiles/cmTC_057c0.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-mxHr0F/CheckFunctionExists.c
+        Linking C executable cmTC_057c0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_057c0.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_057c0.dir/CheckFunctionExists.c.o -o cmTC_057c0
+        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-mxHr0F»
         
       exitCode: 0
   -
@@ -13625,8 +13625,8 @@ events:
     checks:
       - "Looking for IceConnectionNumber in ICE"
     directories:
-      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-5cfHNo"
-      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-5cfHNo"
+      source: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-r8P5Q3"
+      binary: "/home/kirill/\u0417\u0430\u0433\u0440\u0443\u0437\u043a\u0438/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-r8P5Q3"
     cmakeVariables:
       CMAKE_CXX_STDLIB_MODULES_JSON: ""
       CMAKE_C_FLAGS: ""
@@ -13636,17 +13636,17 @@ events:
       variable: "CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER"
       cached: true
       stdout: |
-        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-5cfHNo'
+        Change Dir: '/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-r8P5Q3'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_16726/fast
-        /usr/bin/make  -f CMakeFiles/cmTC_16726.dir/build.make CMakeFiles/cmTC_16726.dir/build
-        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-5cfHNo»
-        Building C object CMakeFiles/cmTC_16726.dir/CheckFunctionExists.c.o
-        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=IceConnectionNumber   -o CMakeFiles/cmTC_16726.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-5cfHNo/CheckFunctionExists.c
-        Linking C executable cmTC_16726
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_16726.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_16726.dir/CheckFunctionExists.c.o -o cmTC_16726  -lICE
-        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/CMakeScratch/TryCompile-5cfHNo»
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_6c6c2/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_6c6c2.dir/build.make CMakeFiles/cmTC_6c6c2.dir/build
+        make[1]: вход в каталог «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-r8P5Q3»
+        Building C object CMakeFiles/cmTC_6c6c2.dir/CheckFunctionExists.c.o
+        /usr/bin/cc -DCHECK_FUNCTION_EXISTS=IceConnectionNumber   -o CMakeFiles/cmTC_6c6c2.dir/CheckFunctionExists.c.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-r8P5Q3/CheckFunctionExists.c
+        Linking C executable cmTC_6c6c2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6c6c2.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_6c6c2.dir/CheckFunctionExists.c.o -o cmTC_6c6c2  -lICE
+        make[1]: выход из каталога «/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/CMakeScratch/TryCompile-r8P5Q3»
         
       exitCode: 0
   -

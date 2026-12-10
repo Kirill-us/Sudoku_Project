@@ -1,7 +1,7 @@
 CMakeFiles/Sudocu.dir/src/menu_window.cpp.o: \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/menu_window.cpp \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/menu_window.cpp \
  /usr/include/stdc-predef.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/menu_window.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/menu_window.h \
  /usr/include/FL/Fl_Window.H /usr/include/FL/Fl.H \
  /usr/include/FL/fl_config.h /usr/include/FL/Fl_Export.H \
  /usr/include/FL/platform_types.h /usr/include/time.h \
@@ -108,15 +108,15 @@ CMakeFiles/Sudocu.dir/src/menu_window.cpp.o: \
  /usr/include/c++/16/bits/stl_bvector.h \
  /usr/include/c++/16/bits/vector.tcc /usr/include/c++/16/array \
  /usr/include/c++/16/compare /usr/include/FL/Fl_Box.H \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/HoverButton.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/HoverButton.h \
  /usr/include/FL/Fl_Button.H /usr/include/FL/fl_draw.H \
  /usr/include/FL/Enumerations.H /usr/include/FL/Fl_Graphics_Driver.H \
  /usr/include/FL/Fl_Device.H /usr/include/FL/Fl_Plugin.H \
  /usr/include/FL/Fl_Preferences.H /usr/include/FL/Fl_Image.H \
  /usr/include/FL/Fl_Pixmap.H /usr/include/FL/Fl_RGB_Image.H \
  /usr/include/FL/Fl_Rect.H /usr/include/FL/Fl_Widget.H \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Generator.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Board.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Generator.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Board.h \
  /usr/include/c++/16/bitset /usr/include/c++/16/string \
  /usr/include/c++/16/bits/stringfwd.h \
  /usr/include/c++/16/bits/char_traits.h \
@@ -197,8 +197,8 @@ CMakeFiles/Sudocu.dir/src/menu_window.cpp.o: \
  /usr/include/c++/16/bits/stl_numeric.h \
  /usr/include/c++/16/pstl/glue_numeric_defs.h \
  /usr/include/c++/16/pstl/execution_defs.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/WidgetStyle.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/constants.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/WidgetStyle.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/constants.h \
  /usr/include/c++/16/iostream /usr/include/c++/16/ostream \
  /usr/include/c++/16/bits/ostream.h /usr/include/c++/16/ios \
  /usr/include/c++/16/streambuf /usr/include/c++/16/bits/streambuf.tcc \

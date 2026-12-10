@@ -1,7 +1,7 @@
 CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o: \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/sudoku_grid.cpp \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/sudoku_grid.cpp \
  /usr/include/stdc-predef.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/sudoku_grid.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/sudoku_grid.h \
  /usr/include/FL/Fl_Widget.H /usr/include/FL/Fl.H \
  /usr/include/FL/fl_config.h /usr/include/FL/Fl_Export.H \
  /usr/include/FL/platform_types.h /usr/include/time.h \
@@ -139,10 +139,10 @@ CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o: \
  /usr/include/asm-generic/errno.h /usr/include/asm-generic/errno-base.h \
  /usr/include/bits/types/error_t.h /usr/include/c++/16/bits/charconv.h \
  /usr/include/c++/16/bits/basic_string.tcc \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/GameController.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Sudoku.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Board.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Generator.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/GameController.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Sudoku.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Board.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Generator.h \
  /usr/include/c++/16/random /usr/include/c++/16/cmath /usr/include/math.h \
  /usr/include/bits/math-vector.h /usr/include/bits/libm-simd-decl-stubs.h \
  /usr/include/bits/flt-eval-method.h /usr/include/bits/fp-logb.h \
@@ -192,7 +192,7 @@ CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o: \
  /usr/include/c++/16/pstl/execution_defs.h /usr/include/c++/16/chrono \
  /usr/include/c++/16/bits/chrono.h /usr/include/c++/16/ratio \
  /usr/include/c++/16/ctime /usr/include/c++/16/bits/parse_numbers.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/constants.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/constants.h \
  /usr/include/FL/Enumerations.H /usr/include/FL/fl_draw.H \
  /usr/include/FL/Fl_Graphics_Driver.H /usr/include/FL/Fl_Device.H \
  /usr/include/FL/Fl_Plugin.H /usr/include/FL/Fl_Preferences.H \

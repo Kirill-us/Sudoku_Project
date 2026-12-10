@@ -1,8 +1,8 @@
 CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o: \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Solver.cpp \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Solver.cpp \
  /usr/include/stdc-predef.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Solver.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Board.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Solver.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Board.h \
  /usr/include/c++/16/array /usr/include/c++/16/compare \
  /usr/include/c++/16/bits/version.h \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++config.h \
@@ -101,4 +101,4 @@ CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o: \
  /usr/include/c++/16/bits/uses_allocator.h \
  /usr/include/c++/16/bits/uses_allocator_args.h /usr/include/c++/16/tuple \
  /usr/include/c++/16/bits/invoke.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Rules.h
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Rules.h

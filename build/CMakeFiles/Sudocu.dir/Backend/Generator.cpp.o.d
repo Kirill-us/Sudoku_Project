@@ -1,8 +1,8 @@
 CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o: \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Generator.cpp \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Generator.cpp \
  /usr/include/stdc-predef.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Generator.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Board.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Generator.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Board.h \
  /usr/include/c++/16/array /usr/include/c++/16/compare \
  /usr/include/c++/16/bits/version.h \
  /usr/include/c++/16/x86_64-pc-linux-gnu/bits/c++config.h \
@@ -161,8 +161,8 @@ CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o: \
  /usr/include/c++/16/bits/stl_numeric.h \
  /usr/include/c++/16/pstl/glue_numeric_defs.h \
  /usr/include/c++/16/pstl/execution_defs.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Solver.h \
- /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Rules.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Solver.h \
+ /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Rules.h \
  /usr/include/c++/16/algorithm /usr/include/c++/16/bits/stl_algo.h \
  /usr/include/c++/16/bits/algorithmfwd.h \
  /usr/include/c++/16/bits/stl_heap.h \

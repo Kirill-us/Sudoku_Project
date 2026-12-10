@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/kirill/Загрузки/Sudoku_refactored/Sudoku
+CMAKE_SOURCE_DIR = /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build
+CMAKE_BINARY_DIR = /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/Sudocu.dir/depend.make
@@ -73,130 +73,130 @@ CMakeFiles/Sudocu.dir/codegen:
 .PHONY : CMakeFiles/Sudocu.dir/codegen
 
 CMakeFiles/Sudocu.dir/main.cpp.o: CMakeFiles/Sudocu.dir/flags.make
-CMakeFiles/Sudocu.dir/main.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/main.cpp
+CMakeFiles/Sudocu.dir/main.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/main.cpp
 CMakeFiles/Sudocu.dir/main.cpp.o: CMakeFiles/Sudocu.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Sudocu.dir/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/main.cpp.o -MF CMakeFiles/Sudocu.dir/main.cpp.o.d -o CMakeFiles/Sudocu.dir/main.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Sudocu.dir/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/main.cpp.o -MF CMakeFiles/Sudocu.dir/main.cpp.o.d -o CMakeFiles/Sudocu.dir/main.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/main.cpp
 
 CMakeFiles/Sudocu.dir/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Sudocu.dir/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/main.cpp > CMakeFiles/Sudocu.dir/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/main.cpp > CMakeFiles/Sudocu.dir/main.cpp.i
 
 CMakeFiles/Sudocu.dir/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Sudocu.dir/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/main.cpp -o CMakeFiles/Sudocu.dir/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/main.cpp -o CMakeFiles/Sudocu.dir/main.cpp.s
 
 CMakeFiles/Sudocu.dir/src/menu_window.cpp.o: CMakeFiles/Sudocu.dir/flags.make
-CMakeFiles/Sudocu.dir/src/menu_window.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/menu_window.cpp
+CMakeFiles/Sudocu.dir/src/menu_window.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/menu_window.cpp
 CMakeFiles/Sudocu.dir/src/menu_window.cpp.o: CMakeFiles/Sudocu.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Sudocu.dir/src/menu_window.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/src/menu_window.cpp.o -MF CMakeFiles/Sudocu.dir/src/menu_window.cpp.o.d -o CMakeFiles/Sudocu.dir/src/menu_window.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/menu_window.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Sudocu.dir/src/menu_window.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/src/menu_window.cpp.o -MF CMakeFiles/Sudocu.dir/src/menu_window.cpp.o.d -o CMakeFiles/Sudocu.dir/src/menu_window.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/menu_window.cpp
 
 CMakeFiles/Sudocu.dir/src/menu_window.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Sudocu.dir/src/menu_window.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/menu_window.cpp > CMakeFiles/Sudocu.dir/src/menu_window.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/menu_window.cpp > CMakeFiles/Sudocu.dir/src/menu_window.cpp.i
 
 CMakeFiles/Sudocu.dir/src/menu_window.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Sudocu.dir/src/menu_window.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/menu_window.cpp -o CMakeFiles/Sudocu.dir/src/menu_window.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/menu_window.cpp -o CMakeFiles/Sudocu.dir/src/menu_window.cpp.s
 
 CMakeFiles/Sudocu.dir/src/game_window.cpp.o: CMakeFiles/Sudocu.dir/flags.make
-CMakeFiles/Sudocu.dir/src/game_window.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/game_window.cpp
+CMakeFiles/Sudocu.dir/src/game_window.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/game_window.cpp
 CMakeFiles/Sudocu.dir/src/game_window.cpp.o: CMakeFiles/Sudocu.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/Sudocu.dir/src/game_window.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/src/game_window.cpp.o -MF CMakeFiles/Sudocu.dir/src/game_window.cpp.o.d -o CMakeFiles/Sudocu.dir/src/game_window.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/game_window.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/Sudocu.dir/src/game_window.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/src/game_window.cpp.o -MF CMakeFiles/Sudocu.dir/src/game_window.cpp.o.d -o CMakeFiles/Sudocu.dir/src/game_window.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/game_window.cpp
 
 CMakeFiles/Sudocu.dir/src/game_window.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Sudocu.dir/src/game_window.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/game_window.cpp > CMakeFiles/Sudocu.dir/src/game_window.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/game_window.cpp > CMakeFiles/Sudocu.dir/src/game_window.cpp.i
 
 CMakeFiles/Sudocu.dir/src/game_window.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Sudocu.dir/src/game_window.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/game_window.cpp -o CMakeFiles/Sudocu.dir/src/game_window.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/game_window.cpp -o CMakeFiles/Sudocu.dir/src/game_window.cpp.s
 
 CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o: CMakeFiles/Sudocu.dir/flags.make
-CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/sudoku_grid.cpp
+CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/sudoku_grid.cpp
 CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o: CMakeFiles/Sudocu.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o -MF CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o.d -o CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/sudoku_grid.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o -MF CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o.d -o CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/sudoku_grid.cpp
 
 CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/sudoku_grid.cpp > CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/sudoku_grid.cpp > CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.i
 
 CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/sudoku_grid.cpp -o CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/sudoku_grid.cpp -o CMakeFiles/Sudocu.dir/src/sudoku_grid.cpp.s
 
 CMakeFiles/Sudocu.dir/src/GameController.cpp.o: CMakeFiles/Sudocu.dir/flags.make
-CMakeFiles/Sudocu.dir/src/GameController.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/GameController.cpp
+CMakeFiles/Sudocu.dir/src/GameController.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/GameController.cpp
 CMakeFiles/Sudocu.dir/src/GameController.cpp.o: CMakeFiles/Sudocu.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Sudocu.dir/src/GameController.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/src/GameController.cpp.o -MF CMakeFiles/Sudocu.dir/src/GameController.cpp.o.d -o CMakeFiles/Sudocu.dir/src/GameController.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/GameController.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/Sudocu.dir/src/GameController.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/src/GameController.cpp.o -MF CMakeFiles/Sudocu.dir/src/GameController.cpp.o.d -o CMakeFiles/Sudocu.dir/src/GameController.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/GameController.cpp
 
 CMakeFiles/Sudocu.dir/src/GameController.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Sudocu.dir/src/GameController.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/GameController.cpp > CMakeFiles/Sudocu.dir/src/GameController.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/GameController.cpp > CMakeFiles/Sudocu.dir/src/GameController.cpp.i
 
 CMakeFiles/Sudocu.dir/src/GameController.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Sudocu.dir/src/GameController.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/src/GameController.cpp -o CMakeFiles/Sudocu.dir/src/GameController.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src/GameController.cpp -o CMakeFiles/Sudocu.dir/src/GameController.cpp.s
 
 CMakeFiles/Sudocu.dir/Backend/Board.cpp.o: CMakeFiles/Sudocu.dir/flags.make
-CMakeFiles/Sudocu.dir/Backend/Board.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Board.cpp
+CMakeFiles/Sudocu.dir/Backend/Board.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Board.cpp
 CMakeFiles/Sudocu.dir/Backend/Board.cpp.o: CMakeFiles/Sudocu.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/Sudocu.dir/Backend/Board.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/Backend/Board.cpp.o -MF CMakeFiles/Sudocu.dir/Backend/Board.cpp.o.d -o CMakeFiles/Sudocu.dir/Backend/Board.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Board.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/Sudocu.dir/Backend/Board.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/Backend/Board.cpp.o -MF CMakeFiles/Sudocu.dir/Backend/Board.cpp.o.d -o CMakeFiles/Sudocu.dir/Backend/Board.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Board.cpp
 
 CMakeFiles/Sudocu.dir/Backend/Board.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Sudocu.dir/Backend/Board.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Board.cpp > CMakeFiles/Sudocu.dir/Backend/Board.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Board.cpp > CMakeFiles/Sudocu.dir/Backend/Board.cpp.i
 
 CMakeFiles/Sudocu.dir/Backend/Board.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Sudocu.dir/Backend/Board.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Board.cpp -o CMakeFiles/Sudocu.dir/Backend/Board.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Board.cpp -o CMakeFiles/Sudocu.dir/Backend/Board.cpp.s
 
 CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o: CMakeFiles/Sudocu.dir/flags.make
-CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Generator.cpp
+CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Generator.cpp
 CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o: CMakeFiles/Sudocu.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o -MF CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o.d -o CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Generator.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o -MF CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o.d -o CMakeFiles/Sudocu.dir/Backend/Generator.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Generator.cpp
 
 CMakeFiles/Sudocu.dir/Backend/Generator.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Sudocu.dir/Backend/Generator.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Generator.cpp > CMakeFiles/Sudocu.dir/Backend/Generator.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Generator.cpp > CMakeFiles/Sudocu.dir/Backend/Generator.cpp.i
 
 CMakeFiles/Sudocu.dir/Backend/Generator.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Sudocu.dir/Backend/Generator.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Generator.cpp -o CMakeFiles/Sudocu.dir/Backend/Generator.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Generator.cpp -o CMakeFiles/Sudocu.dir/Backend/Generator.cpp.s
 
 CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o: CMakeFiles/Sudocu.dir/flags.make
-CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Solver.cpp
+CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Solver.cpp
 CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o: CMakeFiles/Sudocu.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o -MF CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o.d -o CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Solver.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o -MF CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o.d -o CMakeFiles/Sudocu.dir/Backend/Solver.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Solver.cpp
 
 CMakeFiles/Sudocu.dir/Backend/Solver.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Sudocu.dir/Backend/Solver.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Solver.cpp > CMakeFiles/Sudocu.dir/Backend/Solver.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Solver.cpp > CMakeFiles/Sudocu.dir/Backend/Solver.cpp.i
 
 CMakeFiles/Sudocu.dir/Backend/Solver.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Sudocu.dir/Backend/Solver.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Solver.cpp -o CMakeFiles/Sudocu.dir/Backend/Solver.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Solver.cpp -o CMakeFiles/Sudocu.dir/Backend/Solver.cpp.s
 
 CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o: CMakeFiles/Sudocu.dir/flags.make
-CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Sudoku.cpp
+CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o: /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Sudoku.cpp
 CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o: CMakeFiles/Sudocu.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o -MF CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o.d -o CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Sudoku.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o -MF CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o.d -o CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.o -c /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Sudoku.cpp
 
 CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Sudoku.cpp > CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Sudoku.cpp > CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.i
 
 CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend/Sudoku.cpp -o CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend/Sudoku.cpp -o CMakeFiles/Sudocu.dir/Backend/Sudoku.cpp.s
 
 # Object files for target Sudocu
 Sudocu_OBJECTS = \
@@ -235,7 +235,7 @@ Sudocu: /usr/lib/libXext.so
 Sudocu: /usr/lib/libm.so
 Sudocu: /usr/lib/libcairo.so
 Sudocu: CMakeFiles/Sudocu.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable Sudocu"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable Sudocu"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Sudocu.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -247,6 +247,6 @@ CMakeFiles/Sudocu.dir/clean:
 .PHONY : CMakeFiles/Sudocu.dir/clean
 
 CMakeFiles/Sudocu.dir/depend:
-	cd /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/kirill/Загрузки/Sudoku_refactored/Sudoku /home/kirill/Загрузки/Sudoku_refactored/Sudoku /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build /home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/Sudocu.dir/DependInfo.cmake "--color=$(COLOR)" Sudocu
+	cd /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build /home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/build/CMakeFiles/Sudocu.dir/DependInfo.cmake "--color=$(COLOR)" Sudocu
 .PHONY : CMakeFiles/Sudocu.dir/depend
 

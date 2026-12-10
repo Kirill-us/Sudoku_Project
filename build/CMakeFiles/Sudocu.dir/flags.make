@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/kirill/Загрузки/Sudoku_refactored/Sudoku -I/home/kirill/Загрузки/Sudoku_refactored/Sudoku/src -I/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Backend -isystem /usr/include/cairo -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/pixman-1
+CXX_INCLUDES = -I/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project -I/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/src -I/home/kirill/Загрузки/Sudoku_refactored/Sudoku/Sudoku_Project/Backend -isystem /usr/include/cairo -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/pixman-1
 
 CXX_FLAGS = -std=gnu++17
 
