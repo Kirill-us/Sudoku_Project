@@ -1,9 +1,7 @@
-
 #ifndef SUDOKU_H
 #define SUDOKU_H
 
 #include "Board.h"
-#include "Solver.h"
 #include "Generator.h"
 #include <chrono>
 
@@ -39,6 +37,10 @@ public:
     bool hasProgress() const;
     bool clearCell(int row, int col);
     bool isCellWrong(int row, int col) const;
+    bool toggleNote(int r, int c, int digit) { return gameStarted_ && !gameOver_ && !paused_ && board.toggleNote(r,c,digit); }
+    bool hasNote(int r, int c, int digit) const { return board.hasNote(r,c,digit); }
+    void clearNotes(int r, int c) { board.clearNotes(r,c); }
+    void clearAllNotes() { board.clearAllNotes(); }
 
     // time
     void togglePause();
@@ -48,7 +50,6 @@ public:
 private:
     Board board;
     Generator generator;
-    Solver solver;
 
     Difficulty difficulty_;
 

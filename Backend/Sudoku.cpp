@@ -1,15 +1,13 @@
 #include "Sudoku.h"
+namespace { constexpr int MaxErrors = 3; } // namespace нужен для использоания данной константы только в этом файле
 
-Sudoku::Sudoku()
-    : difficulty_(Difficulty::Easy),
-      gameStarted_(false),
-      gameOver_(false),
-      // time
-      paused_(false),
-      elapsedBeforePause_(0),
-
-      errorCount_(0) {
-}
+Sudoku::Sudoku():
+    difficulty_(Difficulty::Easy),
+    gameStarted_(false),
+    gameOver_(false),
+    errorCount_(0),
+    paused_(false),
+    elapsedBeforePause_(0) {} // накопление времени перед паузой
 
 void Sudoku::newGame(Difficulty difficulty) {
     difficulty_ = difficulty;
@@ -31,16 +29,16 @@ void Sudoku::newGame(Difficulty difficulty) {
 
 int Sudoku::getCell(int row, int col) const {
     return board.getCell(row, col);
-}
+} // тк гуи не может обращаться напрямую к getsell(который вне sudoku)
 
 bool Sudoku::makeMove(int row, int col, int value) {
     if (!gameStarted_ || gameOver_ || paused_)
         return false;
     
-    if (row < 0 || row >= 9 || col < 0 || col >= 9) 
+    if (!Board::isValidPosition(row, col)) 
         return false;
 
-    if (value < 1 || value > 9)
+    if (!Board::isDigit(value))
         return false;
 
     if (board.isGiven(row, col))
@@ -52,14 +50,15 @@ bool Sudoku::makeMove(int row, int col, int value) {
     if (!isCorrectMove(row, col, value)) {
         errorCount_++;
 
-        if (errorCount_ >= 3) {
+        if (errorCount_ >= MaxErrors) {
             elapsedBeforePause_ = getElapsedSeconds();
             gameOver_ = true;
         }
     }
 
     if (!gameOver_ && isGameWon()) {
-        elapsedBeforePause_ = getElapsedSeconds();
+        elapsedBeforePause_ += std::chrono::duration_cast<std::chrono::seconds>(
+            std::chrono::steady_clock::now() - startTime_).count();
     }
 
     return true;
@@ -69,8 +68,8 @@ bool Sudoku::isGameWon() const {
     if (!gameStarted_ || gameOver_)
         return false;
 
-    for (int row = 0; row < 9; ++row) {
-        for (int col = 0; col < 9; ++col) {
+    for (int row = 0; row < Board::SIZE; ++row) {
+        for (int col = 0; col < Board::SIZE; ++col) {
             if (board.getCell(row, col) != solution_.getCell(row, col))
                 return false;
         }
@@ -106,17 +105,14 @@ int Sudoku::getOriginalCell(int row, int col) const {
 }
 
 bool Sudoku::isCorrectMove(int row, int col, int value) const {
-    if (!gameStarted_) {
+    if (!gameStarted_) 
         return false;
-    }
 
-    if (row < 0 || row >= 9 || col < 0 || col >= 9) {
+    if (!Board::isValidPosition(row, col))
         return false;
-    }
 
-    if (value < 1 || value > 9) {
+    if (!Board::isDigit(value))
         return false;
-    }
 
     return solution_.getCell(row, col) == value;
 }
@@ -130,26 +126,26 @@ bool Sudoku::isGameOver() const {
 }
 
 // ui
-int Sudoku::remaining(int digit) const {
-    if (digit < 1 || digit > 9) {
+int Sudoku::remaining(int digit) const { // сколько экз цифры остлаось поставить на поле
+    if (!Board::isDigit(digit)) {
         return 0;
     }
 
     if (!gameStarted_) {
-        return 9;
+        return Board::SIZE;
     }
 
     int count = 0;
 
-    for (int row = 0; row < 9; ++row) {
-        for (int col = 0; col < 9; ++col) {
+    for (int row = 0; row < Board::SIZE; ++row) {
+        for (int col = 0; col < Board::SIZE; ++col) {
             if (board.getCell(row, col) == digit) {
                 ++count;
             }
         }
     }
 
-    int result = 9 - count;
+    int result = Board::SIZE - count;
     return result < 0 ? 0 : result;
 }
 
@@ -158,8 +154,8 @@ bool Sudoku::hasProgress() const {
         return false;
     }
 
-    for (int row = 0; row < 9; ++row) {
-        for (int col = 0; col < 9; ++col) {
+    for (int row = 0; row < Board::SIZE; ++row) {
+        for (int col = 0; col < Board::SIZE; ++col) {
             if (board.getCell(row, col) != 0 &&
                 !board.isGiven(row, col)) {
                 return true;
@@ -175,7 +171,7 @@ bool Sudoku::clearCell(int row, int col) {
         return false;
     }
 
-    if (row < 0 || row >= 9 || col < 0 || col >= 9) {
+    if (!Board::isValidPosition(row, col)) {
         return false;
     }
 
@@ -191,7 +187,7 @@ bool Sudoku::isCellWrong(int row, int col) const {
         return false;
     }
 
-    if (row < 0 || row >= 9 || col < 0 || col >= 9) {
+    if (!Board::isValidPosition(row, col)) {
         return false;
     }
 
@@ -220,7 +216,7 @@ void Sudoku::togglePause() {
     }
 }
 
-bool Sudoku::isPaused() const {
+bool Sudoku::isPaused() const { // возвращает продолжительность игры в секундах, не учитывая время нахождения на паузе
     return paused_;
 }
 
@@ -235,8 +231,5 @@ int Sudoku::getElapsedSeconds() const {
 
     auto now = std::chrono::steady_clock::now();
 
-    return elapsedBeforePause_ +
-        std::chrono::duration_cast<std::chrono::seconds>(
-            now - startTime_
-        ).count();
+    return elapsedBeforePause_ + std::chrono::duration_cast<std::chrono::seconds> (now - startTime_).count();
 }

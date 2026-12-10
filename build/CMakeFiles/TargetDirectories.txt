@@ -1,0 +1,3 @@
+/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/Sudocu.dir
+/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/edit_cache.dir
+/home/kirill/Загрузки/Sudoku_refactored/Sudoku/build/CMakeFiles/rebuild_cache.dir

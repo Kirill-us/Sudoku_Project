@@ -14,14 +14,6 @@ public:
     int countSolutions(Board board, int limit = 2);
 
 private:
-    bool isValidRow(const Board& board, int row, int value) const;
-    bool isValidCol(const Board& board, int col, int value) const;
-
-    bool isValidBox(const Board& board, int row, int col, int value) const;
-
-    bool solveRecursive(Board& board) const;
-
-    int countSolutionsRecursive(Board& board, int limit);
+    int search(Board& board, int limit, bool keepSolution) const;
 };
-
 #endif
