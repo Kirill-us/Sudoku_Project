@@ -7,7 +7,7 @@
 | Тёмная тема · подсветка | Светлая тема · карандаш |
 | :---: | :---: |
 | [![Тёмное поле с подсвеченными семёрками](docs/images/game-dark.png)](docs/images/game-dark.png) | [![Светлое поле с пометками 1, 4 и 6 в центральной клетке](docs/images/game-light.png)](docs/images/game-light.png) |
-`
+
 <details>
 <summary>Посмотреть главное меню</summary>
 
