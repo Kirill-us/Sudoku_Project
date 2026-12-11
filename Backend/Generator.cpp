@@ -113,7 +113,7 @@ GeneratedPuzzle Generator::generateGame(Difficulty difficulty) {
     for (int i = 0; i < Board::CELL_COUNT && removed < cellsToRemove; ++i) {
         int position = positions[i];
 
-        int row = position / Board::SIZE;
+        int row = position / Board::SIZE; // преобразование в координаты двумерного массива
         int col = position % Board::SIZE;
 
         int oldValue = puzzle[row][col]; // сохраняем чтобы можно было вернуться к прошлому значаению в случае если цифру нельзя поставить
